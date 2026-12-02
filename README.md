@@ -2,8 +2,8 @@
 > POSIX primitives, custom memory allocators, bit-manipulation, and high-performance kernel structures. Maintained by [@myonathanlinkedin](https://github.com/myonathanlinkedin).
 
 [![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/myonathanlinkedin/c-lowlevel-systems/actions)
-[![Total Modules](https://img.shields.io/badge/Algorithms-77%20Production%20Builds-blue?style=for-the-badge&logo=c)](https://github.com/myonathanlinkedin/c-lowlevel-systems)
-[![Unique Systems](https://img.shields.io/badge/Unique_Architectures-56%20Systems-8957e5?style=for-the-badge)](https://github.com/myonathanlinkedin/c-lowlevel-systems)
+[![Total Modules](https://img.shields.io/badge/Algorithms-78%20Production%20Builds-blue?style=for-the-badge&logo=c)](https://github.com/myonathanlinkedin/c-lowlevel-systems)
+[![Unique Systems](https://img.shields.io/badge/Unique_Architectures-57%20Systems-8957e5?style=for-the-badge)](https://github.com/myonathanlinkedin/c-lowlevel-systems)
 [![Architect](https://img.shields.io/badge/Architect-@myonathanlinkedin-purple?style=for-the-badge&logo=linkedin)](https://github.com/myonathanlinkedin)
 [![Verified](https://img.shields.io/badge/Tests-100%25%20Verified-success?style=for-the-badge)](https://github.com/myonathanlinkedin/c-lowlevel-systems)
 [![License](https://img.shields.io/badge/License-MIT-orange?style=for-the-badge)](LICENSE)
@@ -21,8 +21,8 @@
 ### 📊 Repository Telemetry & Module Counting Methodology
 
 > **How Modules and Builds are Calculated in this Repository:**
-> - **📦 77 Production Builds:** Measures the exact number of self-contained, compilable packages inside the `algorithms/` directory. Each folder constitutes an independent build artifact complete with native source code, comprehensive unit tests, benchmarks, and metadata.
-> - **🔬 56 Unique Architectures:** Measures distinct Computer Science algorithms and data structures implemented in C. When algorithms undergo iterative optimization cycles, each cycle is preserved as an independent production build while tracing back to its core architecture.
+> - **📦 78 Production Builds:** Measures the exact number of self-contained, compilable packages inside the `algorithms/` directory. Each folder constitutes an independent build artifact complete with native source code, comprehensive unit tests, benchmarks, and metadata.
+> - **🔬 57 Unique Architectures:** Measures distinct Computer Science algorithms and data structures implemented in C. When algorithms undergo iterative optimization cycles, each cycle is preserved as an independent production build while tracing back to its core architecture.
 > - **🌐 Global Polyglot Ecosystem:** This repository is one of 14 specialized language spokes orchestrated by [`myonathanlinkedin/codes_container`](https://github.com/myonathanlinkedin/codes_container) (totaling **603 physical builds** across 14 languages). Cross-language implementations are deduplicated and cataloged in the [Master Polyglot Index](https://github.com/myonathanlinkedin/polyglot-systems-index) (**369 verified implementations** spanning **219+ foundational paradigms**).
 
 ---
@@ -31,83 +31,84 @@
 
 | # | Module / Algorithm | Category | Time Complexity | Space Complexity | Verification Driver | Source Code |
 |---|---|---|:---:|:---:|:---:|:---:|
-| 1 | **RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261202_050218_rrr-smr__reduce__reuse__recycl/core.c) |
-| 2 | **The State of Allocators in 2026 - Finally Stabilised** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_170120_the_state_of_allocators_in_202/core.c) |
-| 3 | **Unkernel: Real Linux kernel, compiled to WebAssembly** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_150243_unkernel__real_linux_kernel__c/main.c) |
-| 4 | **The State of Allocators in 2026 - Finally Stabilised** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261127_200127_the_state_of_allocators_in_202/core.c) |
-| 5 | **Kruskal Minimum Spanning Tree with Disjoint-Set Union** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_230220_kruskal_minimum_spanning_tree/core.c) |
-| 6 | **Hopcroft-Karp Bipartite Matching Algorithm** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_230128_hopcroft-karp_bipartite_matchi/main.c) |
-| 7 | **Improved Quantum Algorithms for TSP and More** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_030235_improved_quantum_algorithms_fo/core.c) |
-| 8 | **CYK Parsing Algorithm for Context-Free Grammars** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261125_140210_cyk_parsing_algorithm_for_cont/core.c) |
-| 9 | **Hopcroft-Karp Bipartite Matching Algorithm** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_190226_hopcroft-karp_bipartite_matchi/main.c) |
-| 10 | **Build Your Own Stack-Based Bytecode Virtual Machine in C** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_170107_build_your_own_stack-based_byt/core.c) |
-| 11 | **Build Your Own Stack-Based Bytecode Virtual Machine in C** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_080108_build_your_own_stack-based_byt/core.c) |
-| 12 | **Trie Prefix Tree for Auto-Completion with Frequency Ranking** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_140116_trie_prefix_tree_for_auto-comp/main.c) |
-| 13 | **Two-Phase Commit Protocol Coordinator and Participant State Machine** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261122_150233_two-phase_commit_protocol_coor/core.c) |
-| 14 | **The Cost of Virtual Memory: TLBs and Effective Memory Access Time** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261121_050215_the_cost_of_virtual_memory__tl/main.c) |
-| 15 | **Skip List Aether-Index** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_150245_skip_list_aether-index/main.c) |
-| 16 | **Efficient Classical Algorithms for Ground Energy Estimation of Fermions with** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_110249_efficient_classical_algorithms/main.c) |
-| 17 | **Supporting FOSS projects to transition to memory safe tech** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_110142_supporting_foss_projects_to_tr/core.c) |
-| 18 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_020104_high-throughput_aether-cache_r/core.c) |
-| 19 | **Build Your Own Stack-Based Bytecode Virtual Machine in C** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261119_170533_build_your_own_stack-based_byt/core.c) |
-| 20 | **It s All about the Allocator** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261119_170134_it_s_all_about_the_allocator/core.c) |
-| 21 | **Two-Phase Commit Protocol Coordinator and Participant State Machine** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261118_010257_two-phase_commit_protocol_coor/main.c) |
-| 22 | **An Optimal Online Algorithm for Single-machine Scheduling with Two Agents** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261117_140135_an_optimal_online_algorithm_fo/main.c) |
-| 23 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 5 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_080132_memory_pool_block_allocator_wi/main.c) |
-| 24 | **Memory management in 40 major C projects, a survey** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_030238_memory_management_in_40_major/core.c) |
-| 25 | **Why OS Virtual Memory Paging Saved LLM Inference: The ChronosPaging Breakthrough** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261115_200134_why_os_virtual_memory_paging_s/core.c) |
-| 26 | **Probabilistic data structures in Aether-Graph** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261114_190239_probabilistic_data_structures/main.c) |
-| 27 | **Greg Kurtzer s Ginux is now a userspace kernel** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_110257_greg_kurtzer_s_ginux_is_now_a/main.c) |
-| 28 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_010227_high-throughput_aether-cache_r/core.c) |
-| 29 | **A primer on GPUs and kernel optimization** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261110_150220_a_primer_on_gpus_and_kernel_op/core.c) |
-| 30 | **Suffix Automaton for Linear-Time Substring Indexing** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261109_210223_suffix_automaton_for_linear-ti/main.c) |
-| 31 | **Algorithms** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261109_200121_algorithms/core.c) |
-| 32 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261108_050200_high-throughput_aether-cache_r/main.c) |
-| 33 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_200111_high-throughput_aether-cache_r/core.c) |
-| 34 | **The Lamport Timestamp Trap: Ordered Numbers Aren t Causality** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_190203_the_lamport_timestamp_trap__or/core.c) |
-| 35 | **Singular Value Decomposition (SVD) for Low-Rank Approximation** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261026_030218_singular_value_decomposition/main.c) |
-| 36 | **SIMD and Go** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261025_010141_simd_and_go/core.c) |
-| 37 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 4 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261023_110136_memory_pool_block_allocator_wi/core.c) |
-| 38 | **High-Throughput Chronos-Buffer Ring Buffer Pattern** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261022_030138_high-throughput_chronos-buffer/core.c) |
-| 39 | **Vector Graphics in Lil** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261021_230121_vector_graphics_in_lil/main.c) |
-| 40 | **The 7.3 kernel has been released** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_090134_the_7_3_kernel_has_been_releas/core.c) |
-| 41 | **Topological Sort with Cycle Detection in Directed Graphs** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261019_210135_topological_sort_with_cycle_de/core.c) |
-| 42 | **LSM-Tree MemTable and SSTable Flush Compaction Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261018_110144_lsm-tree_memtable_and_sstable/main.c) |
-| 43 | **Big Fish: Exploiting a 37-Year-Old Kernel Bug in OpenBSD** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261016_190142_big_fish__exploiting_a_37-year/core.c) |
-| 44 | **Safe Optimistic Lock Coupling** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261016_110131_safe_optimistic_lock_coupling/core.c) |
-| 45 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261015_110110_zero-copy_byte_packet_ring_buf/core.c) |
-| 46 | **Arena Allocators in C** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261014_070110_arena_allocators_in_c/core.c) |
-| 47 | **A Simplified Layout Algebra for GPU Kernels** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_090112_a_simplified_layout_algebra_fo/core.c) |
-| 48 | **Cuckoo Filter High-Efficiency Deletion Structure** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_010120_cuckoo_filter_high-efficiency/main.c) |
-| 49 | **Temporal** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261012_210114_temporal/core.c) |
-| 50 | **Borrow-Checker Lifetime and Memory Safety Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_130739_borrow_checker_lifetime_model/core.c) |
-| 51 | **A* Heuristic Pathfinding with Dynamic Obstacle Cost** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_104545_a__heuristic_pathfinding_with/core.c) |
-| 52 | **Materialize** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_101514_materialize/core.c) |
-| 53 | **Runge-Kutta 4th Order Numerical ODE Integrator** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_080213_runge-kutta_4th_order_numerica/main.c) |
-| 54 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 3 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_010822_memory_pool_block_allocator_wi/main.c) |
-| 55 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_004014_lock-free_concurrent_ring_buff/core.c) |
-| 56 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 5 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_223712_huffman_coding_lossless_compre/core.c) |
-| 57 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 2 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_160203_memory_pool_block_allocator_wi/main.c) |
-| 58 | **Communication Between the Compiler, the Build System, and Beyond** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_050648_communication_between_the_comp/core.c) |
-| 59 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 4 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_162352_huffman_coding_lossless_compre/core.c) |
-| 60 | **Bytecode Virtual Machine with Stack Evaluation Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_144334_bytecode_virtual_machine_with/core.c) |
-| 61 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 3 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_144123_huffman_coding_lossless_compre/core.c) |
-| 62 | **Safe Optimistic Lock Coupling** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_120450_safe_optimistic_lock_coupling/core.c) |
-| 63 | **Once: Cache CLI Commands** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_120205_once__cache_cli_commands/core.c) |
-| 64 | **Polynomial Kernels for Interval Completion** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261008_210449_polynomial_kernels_for_interva/main.c) |
-| 65 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261007_220235_lock-free_concurrent_ring_buff/main.c) |
-| 66 | **HyperLogLog Cardinality Estimation Algorithm** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261007_094004_hyperloglog_cardinality_estima/main.c) |
-| 67 | **Singular Value Decomposition (SVD) for Low-Rank Approximation** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_185052_singular_value_decomposition/engine.c) |
-| 68 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 2 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_180334_huffman_coding_lossless_compre/core.c) |
-| 69 | **Runge-Kutta 4th Order Numerical ODE Integrator** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_165147_runge-kutta_4th_order_numerica/core.c) |
-| 70 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 1 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_120526_memory_pool_block_allocator_wi/core.c) |
-| 71 | **Lamport Logical Timestamp Synchronization Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_111517_lamport_logical_timestamp_sync/main.c) |
-| 72 | **Principal Component Analysis with Linear-Time Matrix Decompositions** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_032154_quantum_1-pca_with_pauli_measu/main.c) |
-| 73 | **Count-Min Sketch Heavy Hitters Frequency Estimator** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_001716_count-min_sketch_heavy_hitters/main.c) |
-| 74 | **Custom Buddy Memory Allocation System** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_224659_custom_buddy_memory_allocation/main.c) |
-| 75 | **Copy-on-Write Vector Memory Buffer Management** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_070031_copy-on-write_vector_memory_bu/main.c) |
-| 76 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 1 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_062926_huffman_coding_lossless_compre/main.c) |
-| 77 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_052905_lock-free_concurrent_ring_buff/main.c) |
+| 1 | **Lock-Free Transactional Transformation for Linked Data Structures** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261202_170215_lock-free_transactional_transf/core.c) |
+| 2 | **RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261202_050218_rrr-smr__reduce__reuse__recycl/core.c) |
+| 3 | **The State of Allocators in 2026 - Finally Stabilised** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_170120_the_state_of_allocators_in_202/core.c) |
+| 4 | **Unkernel: Real Linux kernel, compiled to WebAssembly** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_150243_unkernel__real_linux_kernel__c/main.c) |
+| 5 | **The State of Allocators in 2026 - Finally Stabilised** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261127_200127_the_state_of_allocators_in_202/core.c) |
+| 6 | **Kruskal Minimum Spanning Tree with Disjoint-Set Union** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_230220_kruskal_minimum_spanning_tree/core.c) |
+| 7 | **Hopcroft-Karp Bipartite Matching Algorithm** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_230128_hopcroft-karp_bipartite_matchi/main.c) |
+| 8 | **Improved Quantum Algorithms for TSP and More** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_030235_improved_quantum_algorithms_fo/core.c) |
+| 9 | **CYK Parsing Algorithm for Context-Free Grammars** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261125_140210_cyk_parsing_algorithm_for_cont/core.c) |
+| 10 | **Hopcroft-Karp Bipartite Matching Algorithm** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_190226_hopcroft-karp_bipartite_matchi/main.c) |
+| 11 | **Build Your Own Stack-Based Bytecode Virtual Machine in C** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_170107_build_your_own_stack-based_byt/core.c) |
+| 12 | **Build Your Own Stack-Based Bytecode Virtual Machine in C** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_080108_build_your_own_stack-based_byt/core.c) |
+| 13 | **Trie Prefix Tree for Auto-Completion with Frequency Ranking** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_140116_trie_prefix_tree_for_auto-comp/main.c) |
+| 14 | **Two-Phase Commit Protocol Coordinator and Participant State Machine** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261122_150233_two-phase_commit_protocol_coor/core.c) |
+| 15 | **The Cost of Virtual Memory: TLBs and Effective Memory Access Time** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261121_050215_the_cost_of_virtual_memory__tl/main.c) |
+| 16 | **Skip List Aether-Index** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_150245_skip_list_aether-index/main.c) |
+| 17 | **Efficient Classical Algorithms for Ground Energy Estimation of Fermions with** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_110249_efficient_classical_algorithms/main.c) |
+| 18 | **Supporting FOSS projects to transition to memory safe tech** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_110142_supporting_foss_projects_to_tr/core.c) |
+| 19 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_020104_high-throughput_aether-cache_r/core.c) |
+| 20 | **Build Your Own Stack-Based Bytecode Virtual Machine in C** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261119_170533_build_your_own_stack-based_byt/core.c) |
+| 21 | **It s All about the Allocator** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261119_170134_it_s_all_about_the_allocator/core.c) |
+| 22 | **Two-Phase Commit Protocol Coordinator and Participant State Machine** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261118_010257_two-phase_commit_protocol_coor/main.c) |
+| 23 | **An Optimal Online Algorithm for Single-machine Scheduling with Two Agents** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261117_140135_an_optimal_online_algorithm_fo/main.c) |
+| 24 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 5 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_080132_memory_pool_block_allocator_wi/main.c) |
+| 25 | **Memory management in 40 major C projects, a survey** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_030238_memory_management_in_40_major/core.c) |
+| 26 | **Why OS Virtual Memory Paging Saved LLM Inference: The ChronosPaging Breakthrough** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261115_200134_why_os_virtual_memory_paging_s/core.c) |
+| 27 | **Probabilistic data structures in Aether-Graph** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261114_190239_probabilistic_data_structures/main.c) |
+| 28 | **Greg Kurtzer s Ginux is now a userspace kernel** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_110257_greg_kurtzer_s_ginux_is_now_a/main.c) |
+| 29 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_010227_high-throughput_aether-cache_r/core.c) |
+| 30 | **A primer on GPUs and kernel optimization** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261110_150220_a_primer_on_gpus_and_kernel_op/core.c) |
+| 31 | **Suffix Automaton for Linear-Time Substring Indexing** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261109_210223_suffix_automaton_for_linear-ti/main.c) |
+| 32 | **Algorithms** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261109_200121_algorithms/core.c) |
+| 33 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261108_050200_high-throughput_aether-cache_r/main.c) |
+| 34 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_200111_high-throughput_aether-cache_r/core.c) |
+| 35 | **The Lamport Timestamp Trap: Ordered Numbers Aren t Causality** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_190203_the_lamport_timestamp_trap__or/core.c) |
+| 36 | **Singular Value Decomposition (SVD) for Low-Rank Approximation** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261026_030218_singular_value_decomposition/main.c) |
+| 37 | **SIMD and Go** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261025_010141_simd_and_go/core.c) |
+| 38 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 4 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261023_110136_memory_pool_block_allocator_wi/core.c) |
+| 39 | **High-Throughput Chronos-Buffer Ring Buffer Pattern** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261022_030138_high-throughput_chronos-buffer/core.c) |
+| 40 | **Vector Graphics in Lil** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261021_230121_vector_graphics_in_lil/main.c) |
+| 41 | **The 7.3 kernel has been released** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_090134_the_7_3_kernel_has_been_releas/core.c) |
+| 42 | **Topological Sort with Cycle Detection in Directed Graphs** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261019_210135_topological_sort_with_cycle_de/core.c) |
+| 43 | **LSM-Tree MemTable and SSTable Flush Compaction Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261018_110144_lsm-tree_memtable_and_sstable/main.c) |
+| 44 | **Big Fish: Exploiting a 37-Year-Old Kernel Bug in OpenBSD** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261016_190142_big_fish__exploiting_a_37-year/core.c) |
+| 45 | **Safe Optimistic Lock Coupling** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261016_110131_safe_optimistic_lock_coupling/core.c) |
+| 46 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261015_110110_zero-copy_byte_packet_ring_buf/core.c) |
+| 47 | **Arena Allocators in C** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261014_070110_arena_allocators_in_c/core.c) |
+| 48 | **A Simplified Layout Algebra for GPU Kernels** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_090112_a_simplified_layout_algebra_fo/core.c) |
+| 49 | **Cuckoo Filter High-Efficiency Deletion Structure** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_010120_cuckoo_filter_high-efficiency/main.c) |
+| 50 | **Temporal** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261012_210114_temporal/core.c) |
+| 51 | **Borrow-Checker Lifetime and Memory Safety Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_130739_borrow_checker_lifetime_model/core.c) |
+| 52 | **A* Heuristic Pathfinding with Dynamic Obstacle Cost** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_104545_a__heuristic_pathfinding_with/core.c) |
+| 53 | **Materialize** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_101514_materialize/core.c) |
+| 54 | **Runge-Kutta 4th Order Numerical ODE Integrator** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_080213_runge-kutta_4th_order_numerica/main.c) |
+| 55 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 3 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_010822_memory_pool_block_allocator_wi/main.c) |
+| 56 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_004014_lock-free_concurrent_ring_buff/core.c) |
+| 57 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 5 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_223712_huffman_coding_lossless_compre/core.c) |
+| 58 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 2 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_160203_memory_pool_block_allocator_wi/main.c) |
+| 59 | **Communication Between the Compiler, the Build System, and Beyond** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_050648_communication_between_the_comp/core.c) |
+| 60 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 4 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_162352_huffman_coding_lossless_compre/core.c) |
+| 61 | **Bytecode Virtual Machine with Stack Evaluation Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_144334_bytecode_virtual_machine_with/core.c) |
+| 62 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 3 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_144123_huffman_coding_lossless_compre/core.c) |
+| 63 | **Safe Optimistic Lock Coupling** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_120450_safe_optimistic_lock_coupling/core.c) |
+| 64 | **Once: Cache CLI Commands** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_120205_once__cache_cli_commands/core.c) |
+| 65 | **Polynomial Kernels for Interval Completion** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261008_210449_polynomial_kernels_for_interva/main.c) |
+| 66 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261007_220235_lock-free_concurrent_ring_buff/main.c) |
+| 67 | **HyperLogLog Cardinality Estimation Algorithm** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261007_094004_hyperloglog_cardinality_estima/main.c) |
+| 68 | **Singular Value Decomposition (SVD) for Low-Rank Approximation** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_185052_singular_value_decomposition/engine.c) |
+| 69 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 2 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_180334_huffman_coding_lossless_compre/core.c) |
+| 70 | **Runge-Kutta 4th Order Numerical ODE Integrator** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_165147_runge-kutta_4th_order_numerica/core.c) |
+| 71 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 1 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_120526_memory_pool_block_allocator_wi/core.c) |
+| 72 | **Lamport Logical Timestamp Synchronization Engine** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_111517_lamport_logical_timestamp_sync/main.c) |
+| 73 | **Principal Component Analysis with Linear-Time Matrix Decompositions** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_032154_quantum_1-pca_with_pauli_measu/main.c) |
+| 74 | **Count-Min Sketch Heavy Hitters Frequency Estimator** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_001716_count-min_sketch_heavy_hitters/main.c) |
+| 75 | **Custom Buddy Memory Allocation System** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_224659_custom_buddy_memory_allocation/main.c) |
+| 76 | **Copy-on-Write Vector Memory Buffer Management** | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_070031_copy-on-write_vector_memory_bu/main.c) |
+| 77 | **Huffman Coding Lossless Compression and Decompression** <br/><sub>🔄 Iterative Optimization Cycle 1 of 5</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_062926_huffman_coding_lossless_compre/main.c) |
+| 78 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | c | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_052905_lock-free_concurrent_ring_buff/main.c) |
 
 ---
 
@@ -136,4 +137,4 @@ gcc -std=c11 main.c -O2 && ./a.out
 
 ---
 
-<sub>⚡ *Automated Sync & Dynamic Verification Engine by [@myonathanlinkedin](https://github.com/myonathanlinkedin) • Last Synced: 2026-12-02 05:02 UTC*</sub>
+<sub>⚡ *Automated Sync & Dynamic Verification Engine by [@myonathanlinkedin](https://github.com/myonathanlinkedin) • Last Synced: 2026-12-02 17:02 UTC*</sub>

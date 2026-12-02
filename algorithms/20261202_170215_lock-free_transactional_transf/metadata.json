@@ -1,0 +1,14 @@
+{
+  "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-02T17:02:15.402794+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
