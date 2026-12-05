@@ -1,0 +1,14 @@
+{
+  "topic": "A zero-copy lock-free data pipeline for edge streaming",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-05T17:01:33.458321+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
