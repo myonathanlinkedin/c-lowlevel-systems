@@ -1,0 +1,14 @@
+{
+  "topic": "Assembly of long, error-prone reads using repeat graphs",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-06T17:01:23.253641+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
