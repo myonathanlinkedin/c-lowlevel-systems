@@ -1,0 +1,13 @@
+{
+  "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-15T14:02:48.015899+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "engine.c",
+    "main.c"
+  ]
+}
