@@ -1,0 +1,14 @@
+{
+  "topic": "Decoupling lock-free data structures from memory reclamation for static analysis",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-16T17:02:00.318262+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
