@@ -1,0 +1,14 @@
+{
+  "topic": "A Compiler for Position-independent KV Cache Reuse",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-21T13:02:00.024476+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
