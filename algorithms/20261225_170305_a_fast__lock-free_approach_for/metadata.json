@@ -1,0 +1,13 @@
+{
+  "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-25T17:03:05.827854+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "engine.c",
+    "main.c"
+  ]
+}
