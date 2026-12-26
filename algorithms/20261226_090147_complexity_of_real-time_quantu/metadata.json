@@ -1,0 +1,14 @@
+{
+  "topic": "Complexity of Real-Time Quantum Impurity Dynamics",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-26T09:01:47.240882+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
