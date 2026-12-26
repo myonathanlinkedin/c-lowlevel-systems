@@ -1,0 +1,14 @@
+{
+  "topic": "Distance 2-Range Realization by Trees",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2026-12-26T17:01:42.788261+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "core.h",
+    "core.c",
+    "main.c"
+  ]
+}
