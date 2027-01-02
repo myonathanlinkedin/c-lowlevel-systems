@@ -1,0 +1,13 @@
+{
+  "topic": "Research of Register Pressure Aware Loop Unrolling Optimizations for Compiler",
+  "language": "C",
+  "extension": ".c",
+  "category": "c",
+  "timestamp_utc": "2027-01-02T11:02:53.597178+00:00",
+  "source_file": "main.c",
+  "files": [
+    "types.h",
+    "engine.c",
+    "main.c"
+  ]
+}
